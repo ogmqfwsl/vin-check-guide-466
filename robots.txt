@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ogmqfwsl.github.io/vin-check-guide-466/sitemap.xml
